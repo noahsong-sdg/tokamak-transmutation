@@ -1,0 +1,17 @@
+# Large nuclear data libraries and raw Monte Carlo outputs (keep well below 10 MB Git limit)
+nuclear-data/
+runs/
+*.h5
+*.h5m
+*.step
+*.stp
+*.npz
+*.xml
+!docs/**/*.xml
+
+# Python / caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.DS_Store

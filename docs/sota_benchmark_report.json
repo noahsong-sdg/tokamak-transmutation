@@ -1,0 +1,444 @@
+{
+  "track1_multilibrary_uq": {
+    "chrysopoeia_jendl5": {
+      "tbr": {
+        "mean": 1.2039639707455576,
+        "std_dev": 0.0020829456818794376
+      },
+      "au197_kg_yr": {
+        "mean": 2897.8823355142513,
+        "std_dev": 6.43869751138084
+      },
+      "structural_damage": {
+        "first_wall_w": {
+          "dpa_per_fpy": 13.316479715108485,
+          "he_appm_per_fpy": 5.911290722725757,
+          "h_appm_per_fpy": 23.929731951833105,
+          "displacement_energy_ev": 90.0
+        },
+        "structure_v4cr4ti": {
+          "dpa_per_fpy": 15.157048059004468,
+          "he_appm_per_fpy": 34.69349234602748,
+          "h_appm_per_fpy": 278.10519625289123,
+          "displacement_energy_ev": 40.0
+        },
+        "blanket_tank_eurofer97": {
+          "dpa_per_fpy": 0.010004533093348724,
+          "he_appm_per_fpy": 0.06548714805810855,
+          "h_appm_per_fpy": 0.28000657121384276,
+          "displacement_energy_ev": 40.0
+        }
+      }
+    },
+    "chrysopoeia_endfb80": {
+      "tbr": {
+        "mean": 1.22019277852309,
+        "std_dev": 0.0017444917710499523
+      },
+      "au197_kg_yr": {
+        "mean": 2982.1056235242386,
+        "std_dev": 6.363009363980121
+      }
+    },
+    "chrysopoeia_fendl32_jendl5": {
+      "tbr": {
+        "mean": 1.1930196164600368,
+        "std_dev": 0.0015378170914668308
+      },
+      "au197_kg_yr": {
+        "mean": 2882.8614319118906,
+        "std_dev": 6.300607747198516
+      }
+    }
+  },
+  "track2_3_ports_and_spin": {
+    "realistic_ports_iso": {
+      "tbr": {
+        "mean": 0.7993506591437606,
+        "std_dev": 0.001513797237779231
+      },
+      "au197_kg_yr": {
+        "mean": 2180.2772366598865,
+        "std_dev": 3.9065946951663335
+      },
+      "structural_damage": {
+        "first_wall_w": {
+          "dpa_per_fpy": 13.0789242761004,
+          "he_appm_per_fpy": 6.202493342478472,
+          "h_appm_per_fpy": 25.05223247715381,
+          "displacement_energy_ev": 90.0
+        },
+        "structure_v4cr4ti": {
+          "dpa_per_fpy": 16.018969160639838,
+          "he_appm_per_fpy": 40.26097591508964,
+          "h_appm_per_fpy": 322.6436041863779,
+          "displacement_energy_ev": 40.0
+        },
+        "blanket_tank_eurofer97": {
+          "dpa_per_fpy": 0.041580666293193416,
+          "he_appm_per_fpy": 0.41451702472401236,
+          "h_appm_per_fpy": 1.7647373538441342,
+          "displacement_energy_ev": 40.0
+        },
+        "divertor_cassette": {
+          "dpa_per_fpy": 0.9744282082318689,
+          "he_appm_per_fpy": 17.13925623958827,
+          "h_appm_per_fpy": 49.49918952524906,
+          "displacement_energy_ev": 60.0
+        }
+      },
+      "photon_dose": {
+        "outer_tank_prompt_sv_per_hr": {
+          "mean": 14798.342511095141,
+          "std_dev": 511.1178861950059
+        }
+      },
+      "mesh_rz": {
+        "file": "/workspace/runs/sota_v2_realistic_ports_iso/mesh_rz.npz",
+        "nr": 48,
+        "nz": 64,
+        "peak_heating_mw_per_m3": 32.76611038076367,
+        "peak_dpa_per_fpy_ref40ev": 18.03180804847458,
+        "peak_fast_flux_n_cm2_s": 1.2204071464917884e+16,
+        "peak_14mev_flux_n_cm2_s": 1.115016989946576e+16
+      }
+    },
+    "realistic_ports_spin_parallel": {
+      "tbr": {
+        "mean": 0.8010697489515504,
+        "std_dev": 0.0011898660318167317
+      },
+      "au197_kg_yr": {
+        "mean": 2180.5794164464255,
+        "std_dev": 5.130453581263448
+      },
+      "structural_damage": {
+        "first_wall_w": {
+          "dpa_per_fpy": 12.827482258377294,
+          "he_appm_per_fpy": 6.075279349014024,
+          "h_appm_per_fpy": 24.541603273929976,
+          "displacement_energy_ev": 90.0
+        },
+        "structure_v4cr4ti": {
+          "dpa_per_fpy": 15.96540095091286,
+          "he_appm_per_fpy": 40.13974636680152,
+          "h_appm_per_fpy": 321.1023424232174,
+          "displacement_energy_ev": 40.0
+        },
+        "blanket_tank_eurofer97": {
+          "dpa_per_fpy": 0.04172716947848829,
+          "he_appm_per_fpy": 0.40106503226352713,
+          "h_appm_per_fpy": 1.6992324417107403,
+          "displacement_energy_ev": 40.0
+        },
+        "divertor_cassette": {
+          "dpa_per_fpy": 0.9695782789596249,
+          "he_appm_per_fpy": 17.12785133076819,
+          "h_appm_per_fpy": 49.43199413493792,
+          "displacement_energy_ev": 60.0
+        }
+      },
+      "mesh_rz": {
+        "file": "/workspace/runs/sota_v2_realistic_ports_spin_parallel/mesh_rz.npz",
+        "nr": 48,
+        "nz": 64,
+        "peak_heating_mw_per_m3": 7.088522276135843,
+        "peak_dpa_per_fpy_ref40ev": 16.850754285659967,
+        "peak_fast_flux_n_cm2_s": 8892697689088273.0,
+        "peak_14mev_flux_n_cm2_s": 7847711699777051.0
+      }
+    },
+    "realistic_ports_spin_longitudinal": {
+      "tbr": {
+        "mean": 0.8488954572174328,
+        "std_dev": 0.002014706241968337
+      },
+      "au197_kg_yr": {
+        "mean": 2321.2478206120536,
+        "std_dev": 6.193000536721134
+      },
+      "structural_damage": {
+        "first_wall_w": {
+          "dpa_per_fpy": 16.042950505484278,
+          "he_appm_per_fpy": 7.904741196314974,
+          "h_appm_per_fpy": 31.959461382006392,
+          "displacement_energy_ev": 90.0
+        },
+        "structure_v4cr4ti": {
+          "dpa_per_fpy": 17.98318113980857,
+          "he_appm_per_fpy": 47.87693131039093,
+          "h_appm_per_fpy": 382.36856397856724,
+          "displacement_energy_ev": 40.0
+        },
+        "blanket_tank_eurofer97": {
+          "dpa_per_fpy": 0.0698811333354537,
+          "he_appm_per_fpy": 0.742860152668091,
+          "h_appm_per_fpy": 3.1593133223256746,
+          "displacement_energy_ev": 40.0
+        },
+        "divertor_cassette": {
+          "dpa_per_fpy": 0.7091132832706184,
+          "he_appm_per_fpy": 10.777666567096746,
+          "h_appm_per_fpy": 31.272207339921916,
+          "displacement_energy_ev": 60.0
+        }
+      },
+      "mesh_rz": {
+        "file": "/workspace/runs/sota_v2_realistic_ports_spin_longitudinal/mesh_rz.npz",
+        "nr": 48,
+        "nz": 64,
+        "peak_heating_mw_per_m3": 9.23122749980798,
+        "peak_dpa_per_fpy_ref40ev": 21.558014503383973,
+        "peak_fast_flux_n_cm2_s": 1.6416102388426944e+16,
+        "peak_14mev_flux_n_cm2_s": 1.5162066128505378e+16
+      }
+    }
+  },
+  "track4_depletion": {
+    "chrysopoeia_1yr_cf4": {
+      "eoi_years": 1.0,
+      "final_years": 31.0,
+      "chrysopoeia": {
+        "au197_in_blanket_eoi_kg": 2827.7223181534014,
+        "au197_extracted_cumulative_kg": 0.0,
+        "au197_total_produced_kg": 2827.7223181534014,
+        "au195_in_blanket_eoi_g": 282.0218437682931,
+        "tl204_in_blanket_eoi_g": 92.00642201410025,
+        "hg198_depleted_fraction": 0.008636655623630717,
+        "au_cooldown_to_100_bq_per_g_years": 13.742791834635664,
+        "au_cooldown_to_10_bq_per_g_years": 15.43454226565551,
+        "au_cooldown_to_1_bq_per_g_years": 17.126292696675353
+      }
+    },
+    "pm147_5yr_online_extraction": {
+      "eoi_years": 5.0,
+      "final_years": 25.0,
+      "beta_battery": {
+        "pm147_in_blanket_eoi_kg": 185.0832734768078,
+        "pm147_extracted_cumulative_kg": 3748.616715915716,
+        "pm147_total_kg": 3933.699989392524,
+        "pm147_activity_eoi_MCi": 3648.722538533801,
+        "sm151_impurity_total_kg": 42.65397287237609
+      }
+    },
+    "npo2_5yr_safeguards_isomer_patched": {
+      "eoi_years": 5.0,
+      "final_years": 55.0,
+      "isomer_patched": true,
+      "actinide_safeguards": {
+        "u232_total_kg": 44.721961594296666,
+        "u233_total_kg": 0.02368988293244844,
+        "u232_fraction_of_bred_u": 0.23470860306371147,
+        "u_self_protecting_gt_100ppm": true,
+        "pu236_total_kg": 58.26278721946551,
+        "pu238_total_kg": 1897.4226283745347,
+        "pu239_total_kg": 3.9054631315374313,
+        "pu236_fraction_of_bred_pu": 0.02973211799054605,
+        "pu_self_protecting_gt_100ppm": true,
+        "pa231_total_kg": 0.0012652781164741193
+      }
+    }
+  },
+  "track5_criticality_and_shielding": {
+    "keff_scan": [
+      {
+        "channel_kind": "np237_metal",
+        "thickness_mm": 5.0,
+        "nuclear_data_library": "endfb80",
+        "keff_mean": 0.3825291861935539,
+        "keff_std_dev": 0.000805279901227593,
+        "is_subcritical": true,
+        "subcriticality_margin_pcm": 61747.08138064461,
+        "statepoint": "/workspace/runs/sota_v2_keff_np237_metal_5mm/statepoint.50.h5"
+      },
+      {
+        "channel_kind": "np237_metal",
+        "thickness_mm": 15.0,
+        "nuclear_data_library": "endfb80",
+        "keff_mean": 0.7687754681140981,
+        "keff_std_dev": 0.0016749862374065064,
+        "is_subcritical": true,
+        "subcriticality_margin_pcm": 23122.453188590185,
+        "statepoint": "/workspace/runs/sota_v2_keff_np237_metal_15mm/statepoint.50.h5"
+      },
+      {
+        "channel_kind": "np237_metal",
+        "thickness_mm": 25.0,
+        "nuclear_data_library": "endfb80",
+        "keff_mean": 0.988573951927667,
+        "keff_std_dev": 0.001812695128933094,
+        "is_subcritical": true,
+        "subcriticality_margin_pcm": 1142.604807233305,
+        "statepoint": "/workspace/runs/sota_v2_keff_np237_metal_25mm/statepoint.50.h5"
+      },
+      {
+        "channel_kind": "np237_metal",
+        "thickness_mm": 30.0,
+        "nuclear_data_library": "endfb80",
+        "keff_mean": 1.0654871410132079,
+        "keff_std_dev": 0.002498063937378697,
+        "is_subcritical": false,
+        "subcriticality_margin_pcm": -6548.714101320785,
+        "statepoint": "/workspace/runs/sota_v2_keff_np237_metal_30mm/statepoint.50.h5"
+      },
+      {
+        "channel_kind": "npo2",
+        "thickness_mm": 5.0,
+        "nuclear_data_library": "endfb80",
+        "keff_mean": 0.2048954745579005,
+        "keff_std_dev": 0.0005299293568815532,
+        "is_subcritical": true,
+        "subcriticality_margin_pcm": 79510.45254420995,
+        "statepoint": "/workspace/runs/sota_v2_keff_npo2_5mm/statepoint.50.h5"
+      },
+      {
+        "channel_kind": "npo2",
+        "thickness_mm": 25.0,
+        "nuclear_data_library": "endfb80",
+        "keff_mean": 0.6285347271913949,
+        "keff_std_dev": 0.0016390264130521294,
+        "is_subcritical": true,
+        "subcriticality_margin_pcm": 37146.52728086051,
+        "statepoint": "/workspace/runs/sota_v2_keff_npo2_25mm/statepoint.50.h5"
+      },
+      {
+        "channel_kind": "npo2",
+        "thickness_mm": 50.0,
+        "nuclear_data_library": "endfb80",
+        "keff_mean": 0.8855270912427703,
+        "keff_std_dev": 0.001482697353427586,
+        "is_subcritical": true,
+        "subcriticality_margin_pcm": 11447.29087572297,
+        "statepoint": "/workspace/runs/sota_v2_keff_npo2_50mm/statepoint.50.h5"
+      }
+    ],
+    "battery_shielding_1kwth_1m": {
+      "pu236_6cm_du": {
+        "fuel_name": "pu236_tl208",
+        "thermal_power_w": 1000.0,
+        "shield_material": "du",
+        "shield_thickness_cm": 6.0,
+        "shield_mass_kg": 56.01711028762888,
+        "dose_distance_cm": 100.0,
+        "photon_emission_rate_per_s": 107700000000000.0,
+        "dose_rate_sv_per_hr": 0.05783726015737203,
+        "dose_rate_std_dev_sv_per_hr": 0.0012354804984972432,
+        "dose_rate_mrem_per_hr": 5783.726015737203,
+        "dose_rate_msv_per_yr": 507001.4225395232
+      },
+      "pu236_10cm_du": {
+        "fuel_name": "pu236_tl208",
+        "thermal_power_w": 1000.0,
+        "shield_material": "du",
+        "shield_thickness_cm": 10.0,
+        "shield_mass_kg": 173.15830388056222,
+        "dose_distance_cm": 100.0,
+        "photon_emission_rate_per_s": 107700000000000.0,
+        "dose_rate_sv_per_hr": 0.0026614110880255446,
+        "dose_rate_std_dev_sv_per_hr": 0.00019788340516575792,
+        "dose_rate_mrem_per_hr": 266.14110880255447,
+        "dose_rate_msv_per_yr": 23329.929597631923
+      },
+      "pb210_6cm_du": {
+        "fuel_name": "pb210_brem",
+        "thermal_power_w": 1000.0,
+        "shield_material": "du",
+        "shield_thickness_cm": 6.0,
+        "shield_mass_kg": 56.01711028762888,
+        "dose_distance_cm": 100.0,
+        "photon_emission_rate_per_s": 32280000000000.0,
+        "dose_rate_sv_per_hr": 0.0,
+        "dose_rate_std_dev_sv_per_hr": 0.0,
+        "dose_rate_mrem_per_hr": 0.0,
+        "dose_rate_msv_per_yr": 0.0
+      },
+      "pu238_1cm_du": {
+        "fuel_name": "pu238_ref",
+        "thermal_power_w": 1000.0,
+        "shield_material": "du",
+        "shield_thickness_cm": 1.0,
+        "shield_mass_kg": 2.9524687758436876,
+        "dose_distance_cm": 100.0,
+        "photon_emission_rate_per_s": 10630000000.0,
+        "dose_rate_sv_per_hr": 8.041706570299192e-06,
+        "dose_rate_std_dev_sv_per_hr": 8.53524432333109e-08,
+        "dose_rate_mrem_per_hr": 0.8041706570299192,
+        "dose_rate_msv_per_yr": 70.49359979524272
+      }
+    }
+  },
+  "track6_medical_2609_19166": {
+    "compact_dt_targets": {
+      "th232_20cm": {
+        "target_kind": "th232_20cm",
+        "source_rate_n_per_s": 200000000000000.0,
+        "equivalent_dt_fusion_power_mw": 0.0005635175657104799,
+        "target_mass_kg": 662.7503862013027,
+        "target_volume_cm3": 56548.66776461627,
+        "nuclear_heating_kw": 0.39738718231595327,
+        "volumetric_heating_mw_per_m3": 0.007027348265216021,
+        "yields": {
+          "product": "Pa231",
+          "atoms_per_source_n": {
+            "mean": 0.259007707581424,
+            "std_dev": 0.00046651796519349306
+          },
+          "fissions_per_source_n": 0.07294744366663683,
+          "pa231_g_per_year_at_source_rate": 0.627155474068608,
+          "pa231_kg_per_MW_yr_DT": 1.1129297687071986
+        }
+      },
+      "th230_27pct_20cm": {
+        "target_kind": "th230_27pct_20cm",
+        "source_rate_n_per_s": 200000000000000.0,
+        "equivalent_dt_fusion_power_mw": 0.0005635175657104799,
+        "target_mass_kg": 662.7503862013027,
+        "target_volume_cm3": 56548.66776461627,
+        "nuclear_heating_kw": 0.4972282782396155,
+        "volumetric_heating_mw_per_m3": 0.008792926480767458,
+        "yields": {
+          "product": "Th229 (225Ac generator parent)",
+          "th230_n2n_per_source_n": {
+            "mean": 0.08173361733670362,
+            "std_dev": 0.0001236562839103104
+          },
+          "th232_n2n_per_source_n": 0.18666345406922646,
+          "th229_g_per_year_at_source_rate": 0.19619121956184496,
+          "th229_ci_per_year_at_source_rate": 0.03923824391236899,
+          "th229_ci_10MW_6mo_scaled": 348.1545767157908,
+          "ac225_ref_doses_per_yr_from_10MW_6mo": 8355709.84117898
+        }
+      },
+      "np237_1kg": {
+        "target_kind": "np237_1kg",
+        "source_rate_n_per_s": 200000000000000.0,
+        "equivalent_dt_fusion_power_mw": 0.0005635175657104799,
+        "target_mass_kg": 1.0,
+        "target_volume_cm3": 48.899755501222494,
+        "nuclear_heating_kw": 1.0687565924847517,
+        "volumetric_heating_mw_per_m3": 21.856072316313174,
+        "yields": {
+          "product": "Pu236 (-> 228Th / 212Pb generator)",
+          "np237_n2n_per_source_n": {
+            "mean": 0.022912538712085852,
+            "std_dev": 3.472594183079049e-05
+          },
+          "np237_fission_per_source_n": 0.1877774358439546,
+          "pu236_g_per_year_at_source_rate": 0.022021359383805172,
+          "exceeds_100MW_m3_cooling_limit": false
+        }
+      }
+    },
+    "reactor_pin_pa231_to_u232_1e14": {
+      "peak_g_per_g": 0.4150698680382931,
+      "peak_time_years": 2.1,
+      "initial_g": 0.41563270806992947
+    },
+    "reactor_pin_th228_to_th229_1e14": {
+      "peak_g_per_g": 0.24771318933160424,
+      "peak_time_years": 2.1,
+      "initial_g": 0.4156327080699297
+    }
+  },
+  "elapsed_seconds": 378.6
+}
